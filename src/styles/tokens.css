@@ -1,0 +1,67 @@
+:root {
+  /* Brand & Accent */
+  --first-color: #0e2431;
+  --second-color: #6a59d1;
+  --third-color: #5b6475;
+  --hover-color: #5745c7;
+
+  /* Surfaces */
+  --body-bg-color: #cbebf1;
+  --card-bg-color: #ffffff;
+  --modal-bg-color: #ffffff;
+  --header-bg-color: rgba(203, 235, 241, 0.84);
+  --header-sticky-bg: rgba(255, 255, 255, 0.92);
+  --bg-transparent-color: rgba(14, 36, 49, 0.45);
+  --transparent-color-01: rgba(14, 36, 49, 0.08);
+  --transparent-color-02: rgba(106, 89, 209, 0.12);
+  --line-color: #d7d7d7;
+  --bar-track-color: #c5cadf;
+
+  /* Shadows & Radii */
+  --box-shadow: 0 8px 28px rgba(14, 36, 49, 0.09);
+  --box-shadow-strong: 0 18px 42px rgba(14, 36, 49, 0.16);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Typography */
+  --small-font-size: 0.9rem;
+  --normal-font-size: 1rem;
+
+  /* Scrollbar */
+  --scroll-bar-color: #c5cadf;
+  --scroll-thumb-color: #70768a;
+  --scroll-thumb-hover-color: #454f6b;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-header: 900;
+  --z-floating: 950;
+  --z-drawer: 1000;
+  --z-modal: 1100;
+}
+
+:root[data-theme="dark"] {
+  --first-color: #f4f7fb;
+  --second-color: #7c6ce6;
+  --third-color: #b4bcd0;
+  --hover-color: #6a59d1;
+
+  --body-bg-color: #0e1b31;
+  --card-bg-color: #132347;
+  --modal-bg-color: #102048;
+  --header-bg-color: rgba(14, 27, 49, 0.82);
+  --header-sticky-bg: rgba(19, 35, 71, 0.94);
+  --bg-transparent-color: rgba(7, 13, 26, 0.65);
+  --transparent-color-01: rgba(255, 255, 255, 0.1);
+  --transparent-color-02: rgba(124, 108, 230, 0.16);
+  --line-color: #364363;
+  --bar-track-color: #263559;
+
+  --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.32);
+  --box-shadow-strong: 0 20px 48px rgba(0, 0, 0, 0.48);
+
+  --scroll-bar-color: #192644;
+  --scroll-thumb-color: #36436b;
+  --scroll-thumb-hover-color: #5b6996;
+}
